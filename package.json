@@ -1,0 +1,17 @@
+{
+	"name": "deployment-test-railpack-prisma-express",
+	"private": true,
+	"version": "0.0.1",
+	"type": "module",
+	"scripts": {
+		"build": "prisma generate",
+		"start": "node server.js"
+	},
+	"dependencies": {
+		"@prisma/client": "^6.6.0",
+		"express": "^4.21.2"
+	},
+	"devDependencies": {
+		"prisma": "^6.6.0"
+	}
+}
